@@ -1,0 +1,17 @@
+I wrote the text in Portuguese and then translated it using a translator, 
+breaking it into lines to make it easier to read.
+
+-------------------------------------------------------------------------------------------------------------------
+
+Nonrepudiation ensures that systems and software receive information correctly. 
+For example, one party cannot deny the other's information. 
+When information is sent to you, it becomes very difficult to claim that you did not receive it. 
+Nonrepudiation is important for bookstore systems; it denies that a customer made a purchase or initiated a payment, 
+ensuring security for everyone. Another example of nonrepudiation is in system integrity when a new book is added; 
+the action log along with the IP address helps detect and guarantee this in the bookstore system. 
+Another example is that nonrepudiation helps guarantee evidence; 
+records can aid in digital signatures or audit trails and serve as a guarantee to determine the truth. 
+Another tool that can help guarantee security and truth is blockchain technology, 
+where data is immutable, so once created, it is impossible to change.
+ Another helpful tool is digital signatures,
+  which encrypt information so that it cannot be altered, thus ensuring security and also proof of legality.
